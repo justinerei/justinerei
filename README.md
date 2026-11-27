@@ -1,26 +1,25 @@
 <div align="center">
 
-```
-┌─ justinerei@github ─────────────────────┐
-│                                         │
-│  $ whoami                               │
-│  Justine Rei · Full-stack web developer │
-│                                         │
-│  $ what-i-do                            │
-│  I build web apps for schools and       │
-│  small businesses.                      │
-│                                         │
-│  $ status                               │
-│  ● available for freelance work         │
-│                                         │
-└─────────────────────────────────────────┘
-```
+<h1>Hi, I'm Justine 👋</h1>
+
+<h3>Full-stack web developer who builds apps for schools and small businesses</h3>
+
+<p>
+I turn real problems into working products with <b>Laravel</b>, <b>React</b>, and <b>Next.js</b>.<br/>
+Currently building <b>CheckMate</b>, an AI-assisted quiz and paper checker.
+</p>
+
+<img src="https://img.shields.io/badge/●_Available_for_freelance-3fb950?style=for-the-badge" alt="Available for freelance" />
+<img src="https://img.shields.io/badge/BSIT_Student-1f6feb?style=for-the-badge" alt="BSIT Student" />
+<img src="https://img.shields.io/badge/Philippines_🇵🇭-30363d?style=for-the-badge" alt="Philippines" />
+
+<br/><br/>
 
 <img src="https://skillicons.dev/icons?i=laravel,react,nextjs,ts,tailwind,php,mysql,postgres,godot,git&perline=10" alt="Tech stack" />
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-justinereii.vercel.app-3fb950?style=for-the-badge&logo=vercel&logoColor=white)](https://justinereii.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/View_Portfolio-justinereii.vercel.app-3fb950?style=for-the-badge&logo=vercel&logoColor=white)](https://justinereii.vercel.app/)
 [![Email](https://img.shields.io/badge/Hire_me-janolinojustinesa@gmail.com-30363d?style=for-the-badge&logo=gmail&logoColor=white)](mailto:janolinojustinesa@gmail.com)
 
 </div>
@@ -142,6 +141,6 @@ Gym website.
 
 <div align="center">
 
-*Building one commit at a time.* ✨
+*Building one commit at a time. To God be all the glory.*
 
 </div>
